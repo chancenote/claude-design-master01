@@ -1,0 +1,9 @@
+# Brainstorm sessions (visual companion temp files)
+.superpowers/brainstorm/*/content/
+.superpowers/brainstorm/*/state/
+
+# macOS
+.DS_Store
+
+# Local settings
+.claude/settings.local.json
